@@ -1,0 +1,268 @@
+:root {
+  --bg-page: #f4f3ef;
+  --bg-paper: #ffffff;
+  --bg-subtle: #f9f8f6;
+  --ink-main: #18181b;
+  --ink-secondary: #3f3f46;
+  --ink-muted: #71717a;
+  --accent: #1f4e3d;
+  --border: #d4d4d0;
+  --border-strong: #27272a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--ink-main);
+  line-height: 1.55;
+  padding: 2.5rem 1rem;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border);
+  padding: 3rem;
+}
+
+/* TOP HEADER */
+header {
+  border-bottom: 2px solid var(--border-strong);
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.name-block h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink-main);
+}
+
+.name-block .role {
+  font-size: 1.05rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0.25rem 1.25rem;
+  font-size: 0.9rem;
+}
+
+.contact-grid dt {
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.contact-grid dd {
+  color: var(--ink-main);
+}
+
+.contact-grid a,
+.plain-box a {
+  color: var(--ink-main);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+}
+
+.contact-grid a:hover,
+.plain-box a:hover {
+  color: var(--accent);
+}
+
+/* LAYOUT GRID */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 2.5rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+section:last-child {
+  margin-bottom: 0;
+}
+
+h2 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 0.35rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+/* ENTRIES */
+.entry {
+  margin-bottom: 1.25rem;
+  break-inside: avoid;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.entry-title {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.entry-date {
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+.entry-sub {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.4rem;
+}
+
+.entry p {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+/* LISTS */
+ul.clean-list {
+  list-style: square;
+  padding-left: 1.15rem;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+ul.clean-list li {
+  margin-bottom: 0.4rem;
+}
+
+ul.clean-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* BOXES */
+.plain-box {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border);
+  padding: 1rem 1.15rem;
+  margin-bottom: 1rem;
+  break-inside: avoid;
+}
+
+.plain-box h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  color: var(--ink-main);
+}
+
+.plain-box p {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+/* SUBJECT TAGS */
+.subjects-group {
+  margin-top: 0.6rem;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+}
+
+.subjects-group div {
+  margin-bottom: 0.2rem;
+}
+
+/* SIDEBAR TABLES & BLOCKS */
+.lang-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+.lang-table th,
+.lang-table td {
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.5rem;
+  text-align: left;
+}
+
+.lang-table th {
+  background-color: var(--bg-subtle);
+  font-weight: 600;
+  color: var(--ink-main);
+}
+
+.ref-card {
+  border-left: 2px solid var(--accent);
+  padding-left: 0.75rem;
+  margin-bottom: 0.9rem;
+  font-size: 0.88rem;
+  break-inside: avoid;
+}
+
+.ref-card .ref-role {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  font-weight: 700;
+}
+
+.ref-card .ref-name {
+  font-weight: 700;
+  color: var(--ink-main);
+}
+
+@media (max-width: 780px) {
+  .page {
+    padding: 1.5rem;
+  }
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body {
+    background-color: #ffffff;
+    padding: 0;
+  }
+  .page {
+    border: none;
+    padding: 0;
+    max-width: 100%;
+  }
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
